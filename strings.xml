@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">오늘 뭐 입지?</string>
+    <string-array name="seasons">
+        <item>봄</item>
+        <item>여름</item>
+        <item>가을</item>
+        <item>겨울</item>
+    </string-array>
+</resources>
